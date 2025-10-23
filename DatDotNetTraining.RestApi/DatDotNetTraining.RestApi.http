@@ -1,0 +1,6 @@
+@DatDotNetTraining.RestApi_HostAddress = http://localhost:5270
+
+GET {{DatDotNetTraining.RestApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

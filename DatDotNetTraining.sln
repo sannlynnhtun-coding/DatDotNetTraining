@@ -5,6 +5,10 @@ VisualStudioVersion = 17.14.36429.23 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatDotNetTraining.ConsoleApp", "DatDotNetTraining.ConsoleApp\DatDotNetTraining.ConsoleApp.csproj", "{7EEC415F-2247-41DE-9BED-8AC8D908D7FC}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatDotNetTraining.MinimalApi", "DatDotNetTraining.MinimalApi\DatDotNetTraining.MinimalApi.csproj", "{78020FFE-E4D0-4E20-AF84-36357C695896}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatDotNetTraining.RestApi", "DatDotNetTraining.RestApi\DatDotNetTraining.RestApi.csproj", "{03108D27-E552-42D4-B0FA-5E8BA59D38D7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +19,14 @@ Global
 		{7EEC415F-2247-41DE-9BED-8AC8D908D7FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7EEC415F-2247-41DE-9BED-8AC8D908D7FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7EEC415F-2247-41DE-9BED-8AC8D908D7FC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{78020FFE-E4D0-4E20-AF84-36357C695896}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78020FFE-E4D0-4E20-AF84-36357C695896}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78020FFE-E4D0-4E20-AF84-36357C695896}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78020FFE-E4D0-4E20-AF84-36357C695896}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03108D27-E552-42D4-B0FA-5E8BA59D38D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03108D27-E552-42D4-B0FA-5E8BA59D38D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03108D27-E552-42D4-B0FA-5E8BA59D38D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03108D27-E552-42D4-B0FA-5E8BA59D38D7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

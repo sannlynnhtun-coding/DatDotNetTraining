@@ -1,0 +1,6 @@
+@DatDotNetTraining.MinimalApi_HostAddress = http://localhost:5115
+
+GET {{DatDotNetTraining.MinimalApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
